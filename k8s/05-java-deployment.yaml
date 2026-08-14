@@ -6,7 +6,7 @@ metadata:
   labels:
     app: java-demo-app
 spec:
-  replicas: 5
+  replicas: 1
   selector:
     matchLabels:
       app: java-demo-app
@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: java-demo
-        image: ghcr.io/jitenpalaparthi/bmw-java-demo-k8s:v0.0.3
+        image: ghcr.io/Magibalan0073/bmw-java-demo-k8s:v0.0.3
         ports:
         - containerPort: 8080
         env:
